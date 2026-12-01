@@ -386,7 +386,7 @@ export default function Home() {
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto fade-in">
             <a
-              href="/data/AERR-Al-Faruq-Islamic-School-2024-2025.pdf"
+              href="/data/AERR-Al-Faruq-Islamic-School-2026-2027.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-white rounded-2xl p-6 shadow-lg hover-lift flex items-start space-x-4 group"
@@ -398,7 +398,7 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Annual Education Results Report</h3>
-                <p className="text-gray-600 text-sm mt-1">2024-2025 AERR with student achievement data</p>
+                <p className="text-gray-600 text-sm mt-1">2026-2027 AERR with student achievement data</p>
                 <span className="inline-flex items-center text-blue-600 text-sm font-medium mt-2">
                   Download PDF
                   <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -440,7 +440,7 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-bold text-gray-900 group-hover:text-purple-600 transition-colors">View Report Summary</h3>
-                <p className="text-gray-600 text-sm mt-1">Interactive overview of our 2024-2025 results</p>
+                <p className="text-gray-600 text-sm mt-1">View the 2026-2027 report online</p>
                 <span className="inline-flex items-center text-purple-600 text-sm font-medium mt-2">
                   View Page
                   <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
